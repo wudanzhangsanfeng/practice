@@ -3,7 +3,7 @@
 - 姓名拼音：[填写]
 - 学号：[填写]
 - 日期：2026-11-26
-- 个人作业仓库：[填写仓库链接]
+- 个人作业仓库：https://github.com/wudanzhangsanfeng/prictice
 
 ## 环境信息
 
@@ -156,7 +156,7 @@ User packages:
 
 ## 任务六 让 AI 安装一个 PPT Skill（选做）
 
-在项目目录（如 `D:\github_repositories\practice\pptx-demo`）启动 Pi，发送：
+在项目目录 `D:\github_repositories\practice\ppt-demo` 启动 Pi，发送：
 
 > 请从 https://github.com/anthropics/skills 下载 skills/pptx 完整目录，安装到当前项目的 .pi/skills/pptx。保留 SKILL.md、LICENSE.txt 和 scripts 等支持文件，记录源 commit。只安装这个 Skill，不修改其他项目，不自动安装依赖；如目标已存在先说明情况。完成后列出目录结构。
 
@@ -180,6 +180,8 @@ D:\github_repositories\practice\
 │  ├─ practice-01-report.md      # 本报告
 │  ├─ practice-01-issue.md       # Issue 草案
 │  └─ images\                    # 截图（S1-S6，选做 S7/S8、seven.png）
+├─ ppt-demo\
+│  └─ .pi\skills\pptx\           # 任务六（选做）安装的 PPT Skill
 └─ pi-test\
    ├─ hello.py                   # 任务四 A
    ├─ seven.png                  # 任务四 B 原始小图

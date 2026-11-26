@@ -2,7 +2,7 @@
 
 ## 作业仓库
 
-- 个人作业仓库：[填写仓库链接]
+- 个人作业仓库：https://github.com/wudanzhangsanfeng/prictice
 - 报告文件：`practice-01/practice-01-report.md`
 
 ## 完成情况
@@ -12,7 +12,7 @@
 - [x] 任务三 切换模型与思考级别（S3）
 - [x] 任务四 @ 引用代码文件 + 粘贴小图片（S4、S5）
 - [x] 任务五 安装并使用插件 pi-web-access（S6）
-- [ ] 任务六 让 AI 安装 PPT Skill（选做，S7、S8）
+- [x] 任务六 让 AI 安装 PPT Skill（选做，S7、S8）
 
 ## 环境
 
