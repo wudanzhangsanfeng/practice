@@ -1,9 +1,9 @@
 # 实践课1：Pi Agent 安装与使用
 
-- 姓名拼音：[填写]
-- 学号：[填写]
+- 姓名拼音：[tangyu]
+- 学号：[202430224095]
 - 日期：2026-11-26
-- 个人作业仓库：https://github.com/wudanzhangsanfeng/prictice
+- 个人作业仓库：https://github.com/wudanzhangsanfeng/practice
 
 ## 环境信息
 
@@ -66,10 +66,10 @@ pi
 
 ## 任务三 切换模型与思考级别
 
-- 切换前模型：[如 deepseek/deepseek-chat]，思考级别：[如 off]
-- `/model`（或 Ctrl+L）切换为：[如 deepseek/deepseek-reasoner]
+- 切换前模型：deepseek/deepseek-v4-pro，思考级别：off
+- `/model`（或 Ctrl+L）切换为：deepseek/deepseek-flash
 - 发送「请用一句话解释持续集成」，确认会话正常
-- `/thinking`（或 Shift+Tab）将思考级别从 [off] 切换为 [high]
+- `/thinking`（或 Shift+Tab）将思考级别从 off 切换为 high
 
 > 截图 S3（`images/S3a.png`、`images/S3b.png`）：切换前后的模型名称与思考级别状态。
 

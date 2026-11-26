@@ -1,8 +1,8 @@
-# 实践课1： Pi Agent安装与使用 [姓名拼音]
+# 实践课1： Pi Agent安装与使用 [tangyu]
 
 ## 作业仓库
 
-- 个人作业仓库：https://github.com/wudanzhangsanfeng/prictice
+- 个人作业仓库：https://github.com/wudanzhangsanfeng/practice
 - 报告文件：`practice-01/practice-01-report.md`
 
 ## 完成情况
@@ -18,7 +18,7 @@
 
 - Windows 10.0.26200 / Node.js v24.14.0 / npm 11.9.0 / Git 2.53.0
 - Pi 1.6.1（官方安装脚本）
-- 模型：DeepSeek（API Key）+ [视觉模型提供商]（API Key）
+- 模型：DeepSeek（deepseek-v4-pro / deepseek-flash）+ Zhipu（glm-4.5v），均为 API Key 登录
 
 ## 备注
 
