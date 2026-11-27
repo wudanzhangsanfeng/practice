@@ -1,0 +1,11 @@
+# 小组组织仓库的本地克隆（源码分析用，不属于个人作业仓库提交内容）
+practice-02/pi-hunnu-2026/
+
+# 依赖与构建产物
+node_modules/
+dist/
+.artifacts/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
