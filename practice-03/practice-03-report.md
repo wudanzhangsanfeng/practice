@@ -78,9 +78,11 @@ telemetry → schema → chord → tui → codemode → mcp → ai → durable �
 
 每个子包构建时再读取各自 `package.json` 的 `scripts.build`。也就是说，"npm run build"的具体行为由项目配置决定，npm 本身不内置任何编译逻辑；`&&` 表示前一步成功才继续下一步。
 
-> 截图 S3（`images/S3.png`）：显示根 `package.json` 中 `engines.node` 与 `scripts.build` 的定义（可以是同一张图，也可分为两张）。
+> 截图 S3a（`images/S3a.png`）：根 `package.json` 中 `engines.node` 的定义。
+> 截图 S3b（`images/S3b.png`）：根 `package.json` 中 `scripts.build` 的命令链。
 
-![S3](images/S3.png)
+![S3a](images/S3a.png)
+![S3b](images/S3b.png)
 
 ## 任务四：安装项目依赖
 
@@ -156,6 +158,7 @@ node .\packages\coding-agent\dist\bundle\cli.js --version
 > 截图 S5（`images/S5.png`）：显示构建结束的最后一段输出（`Built ... 84 files, 9.4 MiB`）、退出码 0、`Test-Path` 为 True、以及 `--version` 输出的版本号。
 
 ![S5](images/S5.png)
+
 
 ### 3. 后续重新构建
 

@@ -18,7 +18,8 @@
 
 - [x] 任务三 阅读配置，确认安装与编译依据（`engines.node >= 22.19.0`；`npm run build` 读取根 `scripts.build` 的 11 包顺序命令链）
 
-  ![S3](https://github.com/wudanzhangsanfeng/practice/raw/main/practice-03/images/S3.png)
+  ![S3a](https://github.com/wudanzhangsanfeng/practice/raw/main/practice-03/images/S3a.png)
+  ![S3b](https://github.com/wudanzhangsanfeng/practice/raw/main/practice-03/images/S3b.png)
 
 - [x] 任务四 根目录安装依赖（`npm install --ignore-scripts`，added 335 packages，退出码 0）
 
