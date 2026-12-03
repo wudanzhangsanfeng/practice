@@ -15,8 +15,7 @@
 
 - [x] 任务二 重新编译并启动（`npm run build` 成功，`$LASTEXITCODE` 为 0；`node .\packages\coding-agent\dist\cli.js` 打开 Pi 交互界面）
 
-  ![S3a](https://github.com/wudanzhangsanfeng/practice/raw/main/practice-04-images/S3a.png)
-  ![S3b](https://github.com/wudanzhangsanfeng/practice/raw/main/practice-04-images/S3b.png)
+  ![S3](https://github.com/wudanzhangsanfeng/practice/raw/main/practice-04-images/S3.png)
   ![S4](https://github.com/wudanzhangsanfeng/practice/raw/main/practice-04-images/S4.png)
 
 - [x] 任务三 对比两次运行

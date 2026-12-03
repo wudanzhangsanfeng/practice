@@ -46,10 +46,9 @@
 
 保存源码后在仓库根目录执行 `npm run build`。构建过程重新生成了模型目录（1666 个支持工具的模型），11 个子包全部编译成功，最后输出 `Built packages\coding-agent\dist\bundle (84 files, 9.4 MiB)`，`$LASTEXITCODE` 为 `0`。
 
-> 截图 S3a/S3b（`practice-04-images/S3a.png`、`S3b.png`）：根目录执行 `npm run build` 的命令与构建结束返回提示符的部分、以及 `$LASTEXITCODE` 输出 `0`。
+> 截图 S3（`practice-04-images/S3.png`）：根目录执行 `npm run build` 的命令、构建结束返回提示符，以及 `$LASTEXITCODE` 输出 `0`。
 
-![S3a](practice-04-images/S3a.png)
-![S3b](practice-04-images/S3b.png)
+![S3](practice-04-images/S3.png)
 
 随后用本次编译产物启动：
 
@@ -121,7 +120,7 @@ Pi 的最终回复：
 
 记录：**调用了 1 次 `read` 工具**（读取 `practice4.txt`），两类日志交替出现，共进入 **2 轮**模型调用——第 1 轮模型决定调用工具；工具执行完、结果写入上下文后，第 2 轮模型基于工具结果作答。
 
-> 截图 S6（`practice-04-images/S6.png`）：会话 B 的输入指令、`read` 工具读取 practice4.txt 的记录、Pi 返回的实验代号，以及按顺序出现的两条"即将请求模型"与一条"工具结果已加入上下文"日志（一屏放不下可拆为 S6a/S6b 并在报告中按顺序抄录）。
+> 截图 S6（`practice-04-images/S6.png`）：会话 B 的输入指令、`read` 工具读取 practice4.txt 的记录、Pi 返回的实验代号，以及按顺序出现的两条"即将请求模型"与一条"工具结果已加入上下文"日志。
 
 ![S6](practice-04-images/S6.png)
 
